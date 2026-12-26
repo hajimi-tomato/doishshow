@@ -5,6 +5,17 @@
 - [进入 3D 工作室](https://hajimi-tomato.github.io/doishshow/studio/)
 - [直接打开桌面作品集](https://hajimi-tomato.github.io/doishshow/)
 
+## UI / UX 光盘
+
+在房间中打开光盘夹，选择作品并放进电脑。返回房间后可以从电脑桌面继续阅读，退盘后可换一张作品。
+
+| 作品 | 互动体验 |
+| --- | --- |
+| [水乡行](https://hajimi-tomato.github.io/doishshow/studio/water-exhibit.html) | 重组旅行内容，制作一页手账 |
+| [运动周](https://hajimi-tomato.github.io/doishshow/studio/sports-week/) | 对照服务旅程，设计运动卡片 |
+| [校内知推](https://hajimi-tomato.github.io/doishshow/studio/recruit/) | 搭建企业招聘工作台 |
+| [无界风息 HMI](https://hajimi-tomato.github.io/doishshow/studio/hmi/) | 体验模拟行驶，组合三屏座舱 |
+
 ## 仓库目录
 
 | 路径 | 用途 |
