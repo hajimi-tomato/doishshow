@@ -1,0 +1,129 @@
+/* Sleeve edition. The creamy front, a second pale blue ink pass, and the
+   navy reverse. Product images and controls inside the demos keep their colors. */
+body {
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='172' height='172'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.57' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Cpath filter='url(%23p)' opacity='.18' d='M0 0h172v172H0z'/%3E%3C/svg%3E");
+  --denim:#193659; --printing:#1b385e; --stock:#f5f3e8; --proof:#e0ebef;
+  --ink:#172f50; --paper:#fffdf1; --soft:#dce8f1; --dim:#bcd2e8;
+  --ice:#d3ebff; --aqua:#a6cfe7; --blue:#a8d6f9; --ember:153 197 230;
+  background:var(--ink);color:var(--paper)
+}
+body nav {
+  color:#173557; background:var(--grain),#f5f3e8fa;
+  box-shadow:0 1px 0 #193c601b; border:0; backdrop-filter:none;
+}
+body nav::before,.pilot::before,.pilot::after{display:none}
+body nav::after {background:#4984ae;box-shadow:none}
+body nav .pilot{height:3px;background:linear-gradient(90deg,transparent,#275685,transparent);box-shadow:none}
+body nav>a:first-child{font-weight:900;color:#193659;transform:skew(-8deg)}
+body nav .brand i{background:#205084;box-shadow:none}
+body nav .brand i:nth-child(even){background:#6e9ebf}
+body nav :is(#menu,.source), body .discActions button,body nav #chapters a{color:#405775}
+body nav #chapters.open {background:var(--stock)}
+body nav #chapters a:is(.current,:hover,:focus-visible),body nav :is(.source,.discActions button):hover,body nav #menu:hover{
+  color:#0a3868;text-shadow:0 0 .6px currentColor
+}
+body nav>a.toDesk:not(:first-child){
+  color:#f9f8ed;border:0;border-radius:3px;background:#1e3e64;box-shadow:none
+}
+body nav>a.toDesk:before{background:#91bfdf;box-shadow:none}
+body nav>a.toDesk:is(:hover,.current):not(:first-child){background:#306094;color:#fff}
+body #top{
+  color:var(--denim);--blue:#366898;background:var(--stock);isolation:isolate
+}
+body #top:before{background:none;animation:none}
+body #top:after{background:var(--grain);opacity:.94;z-index:3;mix-blend-mode:multiply}
+#top .opening .label, #top .footnote,#top .footnote a:hover {color:#294d73}
+#top .label i{background:#5583a6;box-shadow:none}
+#top .opening .label::before{background:repeating-linear-gradient(90deg,#215086 0 13%,transparent 13% 30%)}
+#top .opening h1{transform:skewX(-10deg)}
+#top .opening h2{color:var(--printing);font-weight:600;letter-spacing:.005em}
+#top .opening h2 span{color:#4577a1}
+#top #orbit{cursor:pointer}
+#top #orbit:focus-visible{outline-color:#245787}
+#top .footnote a i{color:#224572}
+#top .footnote a:hover{color:#316997}
+
+/* Broad fields of ink carry the interview, the journey and the playable work. */
+body section[id]:not(#storyboard){
+  --wash:112 160 204;--surface:transparent;--fill:.045;--ember:154 197 235;
+  --tone:108 161 207;--quiet:#acc7de;--accent:#afdafa;
+  background:var(--grain),var(--ink);
+}
+body :is(section#journey,section#moments,section#film,section#tabs,section#venue,section#p17):not(#storyboard){
+  background-color:#1b385e;--ink:#1b385e
+}
+body section:is(#insight,#journey,#design,#venue,#p17,#end):not(#storyboard)::after{
+  background:
+    radial-gradient(ellipse 52% 135% at 80% 145%,transparent 98%,currentColor 98.25% 99%,transparent 99.25%),
+    radial-gradient(ellipse 51% 130% at 78% 144%,transparent 98%,currentColor 98.25% 99%,transparent 99.25%),
+    radial-gradient(ellipse 50% 125% at 76% 143%,transparent 98%,currentColor 98.25% 99%,transparent 99.25%),
+    radial-gradient(ellipse 49% 120% at 74% 142%,transparent 98%,currentColor 98.25% 99%,transparent 99.25%);
+  opacity:.105;mask-image:linear-gradient(90deg,transparent 44%,black);
+  transform:none;height:clamp(112px,11vw,210px)
+}
+body .fieldwork>.fwTitle h2,body section:not(.fieldwork) .kicker span,#needs>div:first-child h3{
+  color:var(--paper);font-weight:750;letter-spacing:.01em
+}
+body section:not(.fieldwork) .kicker span:before,body .fieldwork>.fwTitle h2:before,body #needs h3:before{
+  width:1em;height:.72em;background:repeating-linear-gradient(90deg,var(--blue) 0 17%,transparent 17% 37%);
+  border:none;box-shadow:none;transform:skewX(-24deg);border-radius:0
+}
+body :is(.spreadIntro,.wireIntro,.typeGrid,.tabLayout,.piecesGrid,.split) h2,
+body .methodList b, body .fileLabels .priority,body .contactPlate strong{
+  letter-spacing:-.035em; font-weight:800; font-style:oblique 9deg
+}
+body .uiStage,body .cinema,body .typeSheet{
+  box-shadow:0 1px 3px #102e4822,0 17px 32px -18px #07214555
+}
+
+/* Reading spreads switch stock; keep UI color samples, bitmap originals
+   and the interactive stage out of the text palette. */
+body section:is(#insight,#insightMethod,#design,#specimen,#pieces,#p13,#p16,#p18,#p19,#p20,#p21,#end):not(#storyboard) {
+  color-scheme:light;
+  --ink:var(--stock);--paper:var(--printing);--soft:#314f6c;--dim:#436180;
+  --quiet:#496587;--blue:#265b8b;--aqua:#2b6184;--ice:#143d65;--rule:#23426530;
+  color:var(--printing);background:var(--grain),var(--ink)
+}
+body section:is(#insightMethod,#design,#p13,#p18,#p20,#end):not(#storyboard) {--ink:var(--proof)}
+body section:is(#insight,#insightMethod,#design,#specimen,#pieces,#p13,#p16,#p18,#p19,#p20,#p21,#end):not(#storyboard)::before{background:none}
+body :is(#insight,#insightMethod) :is(.fwLead,.fwFlow,.methodList,.fwTitle) :is(span,button,p,h3,b,strong,a){
+  color:var(--soft);text-shadow:none
+}
+body :is(#insight,#insightMethod) :is(.fwLead>p:first-child,.fwLead>p:first-child span,.fwFlow strong,.methodList b){
+  color:var(--printing)
+}
+body :is(#insight,#insightMethod) .fwFlow strong{
+  background:none;box-shadow:none;border-color:#32629255;-webkit-text-fill-color:currentColor
+}
+body :is(#insight,#insightMethod) .fwFlow i{background:#5e83a6}
+body :is(#insight,#insightMethod) .fwFlow i:after{border-color:#5e83a6}
+body :is(#insight,#insightMethod) :is(button:hover,.methodList a:hover b){color:#1462a6}
+body section:not(.fieldwork) :is(.kicker button,.kicker a,.sheetTitle,.sheetTitle span,.showcase .sheetTitle b,.spread .showcase .sheetTitle,#wireCompare){color:var(--blue)}
+body section:not(.fieldwork) :is(.wireIntro,.spreadIntro,.reading,.piecesGrid,.typeGrid,.courseBand,.tabLayout,.split) :is(h2,h3){color:var(--paper)}
+body section:not(.fieldwork) :is(.sub,.showcase .reading p,.split p,.split .lead){color:var(--soft)}
+body section:not(.fieldwork) .showcase .reading small{color:var(--dim)}
+body section:not(.fieldwork) :is(.kicker button:hover,.kicker a:hover,.sheetTitle button:hover){color:var(--paper)}
+body section .sheetTitle .magnify{background:#78a7cd2b;color:var(--blue)}
+body section .sheetTitle .magnify:is(:hover,:focus-visible){background:#376495;color:#fff}
+body #specimen .typeSheet{background:var(--denim);color:#fffdf1}
+body #specimen #pigments :is(button,small),body #specimen #pigments+*{color:var(--soft)}
+body #specimen #pigments button[aria-pressed=true] i{outline-color:#335a83}
+body #pieces .beads button i{background:#97b1c8}
+body #pieces .beads button:is([aria-pressed=true],:hover) i{background:var(--denim)}
+body #workshop #labDesk{--ink:#162e4d;--paper:#f7f7ef;--blue:#a5d1f2;--rule:#87adca40}
+body #labDesk :is(.deskBar,.deskFoot,.deskHead){background:var(--denim)}
+body footer{background:var(--denim)}
+
+
+
+body #insightMethod .fwLead p:first-child .fwKeep{color:#235e91}
+#specimen .textTrial :is(input,button){border-color:#15395738;color:#19375a;background:#fff8}
+#specimen .textTrial button:is(:hover,[aria-pressed=true]){background:#214775;color:#fffdf2}
+#specimen .textTrial input[type=range]{background:none;accent-color:#316496}
+body #p18 .reading .sheetAction,body #specimen .swatchCopy{color:#255a8c}
+body #p18 .reading .sheetAction:hover,body #specimen .swatchCopy:hover{color:#102d50;text-decoration:underline}
+#workshop #labDesk :is(.kit,.inspect){background:#162f4f}
+#workshop #labDesk .bench{background:radial-gradient(#94bcde42 .8px,transparent 1px) 50% 50%/19px 19px,#102641}
+#workshop #labDesk :is(.deskModes,.viewportTools,.property input){background-color:#0e223c}
+#workshop #labDesk #save{background:#e4eff7;color:#18385d;box-shadow:none}
+#workshop #labDesk #save:hover{background:var(--stock)}
