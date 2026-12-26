@@ -218,7 +218,12 @@ async function loadCabin(){
  loaded=true
  if(ready)showLayout(mine)
 }
-loadCabin().catch(()=>{$('#saved').textContent='样机未载入，请检查 assets 文件夹。'})
+const cabinLoader = new IntersectionObserver(([entry])=>{
+ if(!entry.isIntersecting) return
+ cabinLoader.disconnect()
+ loadCabin().catch(()=>{$('#saved').textContent='样机未载入，请检查 assets 文件夹。'})
+},{rootMargin:'1500px 0px'})
+cabinLoader.observe($('#lab'))
 
 // A band of fine contours follows the light of the original instrument panel.
 // Only re-rasterise when the stage itself changes size.

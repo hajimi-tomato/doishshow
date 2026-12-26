@@ -2,6 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preload" href="assets/drive.jpg" as="image" fetchpriority="high">
 <title>无界风息 · 无界系列 · 三屏座舱主题设计</title>
 <link rel="icon" href="assets/disc.webp"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="night.css"><link rel="stylesheet" href="glass.css">
 <link rel="stylesheet" href="room.css"><script defer src="room.js"></script>
@@ -102,7 +103,7 @@
 <div class="miniPlayer"><button id="miniSwap" aria-label="展开或收起音乐界面"><span class="cut" data-source="home" data-crop="285 149 216 116 860"></span></button>
 <div class="choices" id="musicSize"><button aria-pressed="false">首页卡片</button><button aria-pressed="true">完整音乐</button></div></div></div>
 <div class="soundWork"><div id="musicStage" class="screen">
-<img src="assets/music.jpg" alt="音乐原稿中的播放区和发现音乐">
+<img loading="lazy" src="assets/music.jpg" alt="音乐原稿中的播放区和发现音乐">
 <div id="songLayer"></div></div>
 <div class="caption"><div class="trackBar"><button aria-label="上一首" id="backSong">‹</button><small id="songInfo" aria-live="polite">兄弟抱一下 · 庞龙</small><button id="nextSong" aria-label="下一首">›</button></div><button id="songReset">恢复原稿 ↺</button></div>
 <p class="micro">无声交互演示 · 选中的曲目会带入座舱设计台的音乐页。</p></div>

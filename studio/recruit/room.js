@@ -32,3 +32,5 @@
     send('room')
   }, true)
 })()
+
+;window.frameElement?.dispatchEvent(new Event('exhibit-ready'))
