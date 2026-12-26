@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>校内知推 · 招聘管理系统</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="edition.css">
+</head><body>
+<header><div class="wrap mast">
+<a href="#top" class="imprint"><b aria-hidden="true"><i></i><i></i><i></i></b>校内知推</a>
+<nav><a href="#research">项目调研</a><a href="#desk">数据与设计</a><a href="#review">简历审阅</a><a href="#pool">人才管理</a><a href="#lab">工作台搭建</a></nav>
+<button class="gallery" data-gallery><i data-i="grid"></i>提案预览</button></div></header>
+<main>
+<section class="cover" id="top">
+<canvas id="profiles" aria-hidden="true"></canvas>
+<div class="wrap"><div class="opening">
+<div class="edition"><em>In Profile</em><b></b>UI-Z03</div>
+<h1>校内知推</h1><h2>招聘管理系统</h2>
+<p>从一份简历，看见一个人。<br>为中小企业设计的招聘工作台，将简历筛选、面试安排和渠道数据放在同一处。</p>
+<div class="actions"><a class="primary" href="#editor">搭建工作台 <i data-i="right"></i></a><a class="link" href="#research">阅读设计故事 <i data-i="down"></i></a></div>
+</div></div>
+</section>
+<div class="colophon"><div class="wrap"><div><small>项目类型</small>B 端产品设计</div><div><small>个人职责</small>需求分析、用户调研、交互与界面设计</div><div><small>完成形式</small>个人独立作品</div><a href="https://www.zcool.com.cn/work/ZNzE4MTg0NTY=.html" target="_blank" rel="noopener noreferrer">站酷作品 <i data-i="up"></i></a></div></div>
+<section id="research" class="section wrap">
+<div class="eyebrow">01　项目调研</div>
+<div class="split lead"><h2>一张工作台，<br>三种工作节奏。</h2>
+<div><p>为了补上自己在 B 端设计上的缺口，我独立做了校内知推。调研资料收集起来并不容易。要理解招聘人员的日常，我先把三份调研记录放在一起，看看每个人每天都要做哪些决定。</p><p>对中小企业来说，内推、校招和猎头各有渠道。简历散在不同地方，人才储备难更新，招聘进度也很难统计。</p><button data-img="p2" class="text">项目背景 ↗</button>　<button data-img="p3" class="text">设计目标 ↗</button></div></div>
+<div class="people"><div id="names"></div><article id="profile" aria-live="polite"></article></div>
+<div class="references"><button data-img="p4">用户调研</button><button data-img="p5">系统结构</button><button data-img="p6">低保真原稿</button></div>
+</section>
+<section id="desk" class="section tint">
+<div class="wrap">
+<div class="dataStudy">
+<div class="eyebrow">02　数据可视化</div>
+<div class="split lead"><h2>看变化，<br>看高低，还是看占比？</h2><p>这个项目里，我花心思最多的是数据可视化。要把待办、面试日历、人才来源和招聘渠道排进一屏，先得分清每组数据要回答什么问题。拿工作台上的三张图来试一试。</p></div>
+<div class="plot"><div id="plotChoices"></div>
+<figure><img id="graph" alt=""><figcaption id="graphCap"></figcaption></figure></div></div>
+<div class="layout flip" id="login"><div class="notes"><div class="eyebrow">系统入口</div><h2>三种登录方式。</h2><p>账号、手机验证码和扫码共用同一块操作区。输入内容变了，右侧的盾牌和系统标识依然留在原位。</p><div id="logins" class="options"></div><button class="text" data-img="p7">登录页提案 ↗</button></div><div id="loginView"></div></div>
+<div class="layout" id="dashboard"><div class="notes"><div class="eyebrow">首页工作台</div><h2>今天，先看什么？</h2><p>顶部汇总招聘进度，左下方把面试时间和具体事项对齐。右侧两张渠道图表使用同一时间跨度，便于比较。</p><div class="options" id="charts"></div><p class="feedback" id="chartNote"></p><a class="text" href="#editor">用这些组件搭建工作台 ↓</a></div><div id="dash"></div></div>
+</div></section>
+<section class="section" id="review"><div class="wrap">
+<div class="reader">
+<aside><div class="eyebrow">03　简历审阅</div>
+<div class="reviewHead"><h2>看岗位，<br>还是看人？</h2></div><div class="steps" id="steps"></div><div id="story" aria-live="polite"></div><button class="text" id="evidence" data-img="p10">查看设计依据 ↗</button><button class="reset" id="reset"><i data-i="reset"></i>重置</button></aside>
+<div class="readerMain">
+<div id="stage"></div>
+<div class="below"><div class="options" id="reviewTabs"></div><button class="text" id="zoom"><i data-i="expand"></i>放大</button></div></div></div>
+<div class="pair"><div><h3>从阅读，到下一步。</h3><p>确定下一次联系时间，只需要给自己留一条计划。发出面试邀请前，还要对齐地点、面试官和通知方式。</p></div><button data-img="s12"><i data-i="clock"></i>下次跟进 <i data-i="up"></i></button><button data-img="s7"><i data-i="calendar"></i>面试邀请 <i data-i="up"></i></button></div>
+</div></section>
+<section id="pool" class="section wrap">
+<div class="layout flip"><div class="notes"><div class="eyebrow">04　企业人才库</div><h2>留下有用的记录。</h2><p>岗位树和人员列表延续了初筛页的结构。进入人才库，记录的用途变了。离职标记留下时间和原因，能力评价保留具体印象，自定义标签方便下一次查找。</p>
+<div class="sheets" id="forms"></div></div><div id="poolView"></div></div>
+<div class="duo"><article><h3>账号里的任务进度</h3><p>智聘页用账号状态分清已激活、待激活和已失效。中央展开任务进度，右侧保留当日数据和实时动态。</p><div id="ai"></div></article>
+<article><h3>部门里的职位缺口</h3><p>职位页把整体招聘情况放在表格上方。确认总体进度后，再按部门查看具体职位和人数。</p><div id="job"></div></article></div>
+</section>
+<section class="system">
+<div class="wrap layout"><div class="notes"><div class="eyebrow">界面规范</div><h2>把变化放在细节里。</h2>
+<p>我最满意的是整套界面的平衡感。不同页面共用导航、统计和表格的骨架。把导航展开或收起，模块顺序不变，选中项仍然用蓝色辨认。</p>
+<div class="options" id="navDemo"></div><button class="text" data-img="p8">导航设计稿 ↗</button>
+</div><div id="systemPreview"></div></div></section>
+<section id="lab" class="studio"><div class="wrap">
+<div class="eyebrow">05　工作台搭建　/　交互练习</div>
+<div class="studioLead"><h2>这一屏，由你安排。</h2><p>用我的原稿组件搭一张自己的招聘工作台。试着把面试日历移到第一行，或从空白布局开始。</p></div>
+</div>
+<div id="editor" tabindex="-1">
+<div class="command">
+<strong>我的工作台</strong>
+<label class="choice"><select id="template" aria-label="起始布局"><option value="base">日常招聘</option><option value="channel">渠道分析</option><option value="jobs">职位总览</option><option value="blank">空白布局</option></select></label>
+<div class="history"><button id="undo" title="撤销" aria-label="撤销"><i data-i="reset"></i></button><button id="redo" title="重做" aria-label="重做"><i data-i="reset"></i></button></div>
+<button id="restore">还原</button><button id="compare">对照原稿</button><button id="enlarge" title="展开搭建器" aria-label="展开搭建器"><i data-i="expand"></i></button><button class="primary" id="save"><i data-i="download"></i>导出 PNG</button></div>
+<div class="build">
+<div class="library"><div class="libTop"><b>原稿组件</b><small>18</small></div><div class="filters"></div><div id="pieces"></div></div>
+<div class="desktop">
+<div id="context"></div>
+<div id="surface"><div id="workspace"></div></div>
+<div class="deskStatus"><span id="status" role="status"></span><button data-img="p9">工作台提案 ↗</button></div>
+</div></div></div>
+</section>
+<section class="closing"><div class="wrap"><button class="sleeveArt" aria-label="翻转光盘封套"><img src="assets/recruit-disc.webp" alt="校内知推光盘"><img src="assets/recruit-front.webp" alt="校内知推封面"></button><div><em>In Profile</em><h2>从一份简历，<br>看见一个人。</h2><p>我独立完成了从需求分析、用户调研到整套界面的设计。作品已发布在站酷，未作为商业产品上线。</p><button class="text" data-gallery>完整提案与界面 <i data-i="up"></i></button></div></div></section>
+</main><footer class="wrap"><a class="brand" href="#top"><img alt="校内知推" src="assets/logo.png"></a><span>界面与数据来自设计稿，仅作交互演示</span><button class="text" data-gallery>全部原稿 ↗</button><a href="#top">回到顶部 ↑</a></footer>
+<dialog id="viewer"><div class="bar"><button id="index"><i data-i="grid"></i>全部原稿</button><strong id="caption"></strong><button id="scale" aria-label="切换放大"><i data-i="expand"></i></button><button aria-label="关闭" id="close"><i data-i="x"></i></button></div><div id="thumbs"></div><div id="canvas"></div><div id="strip"><button aria-label="上一张" id="prev"><i data-i="left"></i></button><span id="count"></span><button aria-label="下一张" id="next"><i data-i="right"></i></button></div></dialog>
+<script src="assets/widgets.js"></script><script src="app.js"></script><script src="edition.js"></script><script src="studio.js"></script><script src="room.js"></script></body></html>
