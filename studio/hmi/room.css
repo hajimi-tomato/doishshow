@@ -1,0 +1,23 @@
+header.inRoom {padding-inline:3.5vw;gap:clamp(14px,2vw,38px);white-space:nowrap}
+.inRoom .roomAction {min-height:42px;color:var(--gold);font-size:14px}
+.inRoom .roomAction:hover {color:white;text-shadow:0 0 14px var(--gold)}
+.inRoom .brand {margin-right:auto}
+.inRoom .archive {margin-left:auto}
+@media(max-width:1000px){
+  .inRoom .brand small {display:none}
+  .inRoom nav {gap:16px}
+  header.inRoom {font-size:13px}
+}
+@media(max-width:840px){
+  .inRoom .brand {display:none}
+}
+@media(max-width:760px){
+  header.inRoom {gap:12px}
+  .inRoom #menu {margin:0 0 0 auto}
+  .inRoom .archive {margin-left:0}
+  .inRoom .roomAction {font-size:13px}
+}
+@media(max-width:360px){
+  .inRoom .archive i {display:none}
+  header.inRoom {gap:6px}
+}

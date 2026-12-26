@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>无界风息 · 无界系列 · 三屏座舱主题设计</title>
+<link rel="icon" href="assets/disc.webp"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="night.css"><link rel="stylesheet" href="glass.css">
+<link rel="stylesheet" href="room.css"><script defer src="room.js"></script>
+</head>
+<body>
+<header>
+<a class="brand" href="#start"><i aria-hidden="true"></i>无界风息 <small>HMI</small></a>
+<button id="menu" aria-expanded="false" aria-controls="links">目录</button><nav id="links"><a href="#before">设计起点</a><a href="#drive">仪表</a><a href="#center">主屏</a><a href="#sound">音乐</a><a href="#lab">座舱设计台</a></nav>
+<button class="archive" data-index><i></i>原稿预览</button>
+</header>
+<main>
+<section id="start">
+<div class="horizon" aria-hidden="true"><canvas id="timber"></canvas></div><canvas id="road" aria-hidden="true"></canvas>
+<div class="intro">
+<div class="meta">UI-Z05 <i></i> 个人独立概念设计</div>
+<h1>无界风息</h1>
+<em>Within Reach</em>
+<p>无界系列　/　三屏座舱主题设计</p>
+</div>
+<div class="marker">
+<div><b id="readout">450</b><span>m</span></div>
+<span class="turn">前方右转</span>
+</div>
+<div class="driving">
+<div class="speedDial">
+<canvas id="gauge" width="340" height="260" aria-hidden="true"></canvas>
+<div><b id="speed">45</b><small>km/h</small></div>
+</div>
+<div class="cruise">
+<div class="cruiseBar"><button id="brake" aria-label="减速" title="减速">−</button><span id="pace">模拟行驶</span><button id="accelerate" aria-label="加速" title="加速">＋</button></div>
+</div></div>
+<a class="next" href="#before">设计起点 <span>↓</span></a><div class="dissolve"></div>
+</section>
+<section id="before" class="sheet"><div id="bridge" aria-hidden="true"><canvas></canvas></div>
+<div class="landscape" aria-hidden="true"></div>
+<div class="wrap materialSpread">
+<div class="materialStory">
+<div class="folio">设计起点 <button data-img="2">项目背景 ↗</button></div>
+<h2>把木材的温度，<br><span>留在夜色里。</span></h2>
+<p>做「无界」系列时，我想把木饰面的质感带进车机。白天能看见细密的纹理，入夜后，光只停在轮廓上。</p>
+<p>对比几款车机后，我参考零跑 C01 的三屏布局，独立设计了这套主题。深棕打底，咖色铺在半透明面板上，杏金留给刻度和按键。</p>
+<button class="principle" data-img="3">舒适　·　内涵　·　高端 <span>↗</span></button>
+<div class="finishes" role="group" aria-label="主题色与界面细节">
+<button aria-label="杏金，仪表刻度" aria-pressed="true" style="--chip:#F8CB94"></button>
+<button aria-label="咖色，主屏面板" aria-pressed="false" style="--chip:#99633D"></button>
+<button aria-label="深棕，音乐控制" aria-pressed="false" style="--chip:#38322D"></button>
+<button aria-label="墨灰，导航底图" aria-pressed="false" style="--chip:#29262A"></button>
+<button aria-label="暖白，充电读数" aria-pressed="false" style="--chip:#FDFCFB"></button>
+<button class="spec" data-img="5">色彩与字体 ↗</button>
+</div>
+<div class="typeLine">苹方 · 中文 <i></i> DIN · 数字 <i></i> Arial · 英文</div>
+</div>
+<div class="materialStage">
+<div class="glassPlate">
+<div class="plateTop"><div><span class="materialDot"></span><b id="toneName"></b><span id="toneHex"></span></div><button data-img="4">情绪版 ↗</button></div>
+<button class="lens" id="materialView" data-img="drive" aria-label="查看对应界面原稿"></button>
+<div class="plateFoot">
+<div aria-live="polite"><h3 id="toneRole"></h3><p id="toneNote"></p></div>
+<div class="stepTone"><button aria-label="上一种材质">‹</button><button aria-label="下一种材质">›</button></div>
+</div>
+</div>
+</div></div></section>
+<section id="drive" class="wrap chapter">
+<div class="folio">仪表 <button data-img="8">提案 08 ↗</button></div>
+<div class="twocol"><h2>同一次右转，<br>留下多少信息？</h2><div><p>仪表和中控首页都写着 800 米。仪表只留转向和距离，首页还写出了光谷大道、剩余里程与到达时间。</p>
+<div id="meterHint" hidden><button id="meterBack">返回行驶对照 ↗</button></div><div class="choices" id="layers"><button aria-pressed="true">方向与距离</button><button aria-pressed="false">试放完整路口卡</button></div></div></div>
+<div class="meter-compare"><div><span>仪表分区</span><small>同一块屏幕，三种阅读重点。</small></div>
+<div id="meterModes" class="choices" role="group" aria-label="仪表原稿状态"><button type="button" data-mode="drive" aria-pressed="true">行驶</button><button type="button" data-mode="park" aria-pressed="false">驻车</button><button type="button" data-mode="charge" aria-pressed="false">充电</button></div></div>
+<div id="meter" class="screen"><img src="assets/drive.jpg" alt="行驶仪表原稿"><div class="routeDetail"><img src="assets/home.jpg" alt="中控首页内的光谷大道导航卡"></div></div>
+<div class="caption"><p id="routeNote" aria-live="polite">转向提示只占挡位下方的一条窄带，车道与两侧表盘依然完整。</p><button id="meterOriginal" data-img="drive">放大行驶原稿 ↗</button></div>
+</section>
+
+<section id="modes" class="wrap chapter">
+<div class="folio">状态切换 <button data-img="6">仪表布局 ↗</button></div>
+<div class="modeTitle"><h2>车停下来以后</h2><p>行驶时，车道占据中央。停下来后，车模转向侧面，腾出的位置用来回答两个问题。</p></div>
+<div class="modes">
+<article><button data-img="park"><img loading="lazy" src="assets/park.jpg" alt="驻车状态，查看大图"></button><h3>驻车时，哪里需要留意？ <button data-img="park" aria-label="放大驻车原稿">↗</button></h3><p>左前胎的 1.5 bar 单独点亮。车模左侧给了胎压，右侧留给媒体和行车数据。</p></article>
+<article><button data-img="charge"><img loading="lazy" src="assets/charge.jpg" alt="充电状态，查看大图"></button><h3>充电时，还要等多久？ <button data-img="charge" aria-label="放大充电原稿">↗</button></h3><p>电量 64% 放大，剩余 23 分钟紧跟在下方。车模向右让出位置，原先的媒体区退出画面。</p></article>
+</div></section>
+<section id="center" class="chapter wrap">
+<div class="folio">主屏 · 中控 <button data-img="9">提案 09 ↗</button></div>
+<div class="cockpit">
+<div class="explain"><h2>一眼看路，<br>伸手切歌。</h2>
+<div class="choices" id="switches"></div>
+<p id="stateNote" aria-live="polite"></p>
+<div id="homeFocus" class="choices" role="group" aria-label="查看首页分区"><button aria-pressed="false">地图</button><button aria-pressed="false">音乐与电话</button><button aria-pressed="false">车况</button></div>
+<div class="tools"><button id="viewState">放大原稿 ↗</button><button id="resetState">↺ 还原</button><a href="#lab">重排首页 ↓</a></div>
+</div>
+<div class="screen" id="dashboard"><img id="display" width="1920" height="1080" src="assets/home.jpg" alt="中控首页"><div id="touch"></div><div id="focusMask" aria-hidden="true"></div></div>
+</div>
+<div class="caption"><small>交互演示 · 页面切换与双区调温</small><button data-screens>全部界面 ↗</button></div>
+</section>
+<section id="sound" class="chapter wrap">
+<div class="folio">音乐 <button data-img="music">音乐原稿 ↗</button></div>
+<div class="soundPair">
+<div class="soundText"><h2>从一张卡片，<br>到整个歌单。</h2>
+<p>首页只留半列给音乐。点开后，圆形唱片展开成方形封面，歌名和播放键仍然上下相邻。正在听的歌留在左边，右边就能慢慢挑下一首。</p>
+<div class="miniPlayer"><button id="miniSwap" aria-label="展开或收起音乐界面"><span class="cut" data-source="home" data-crop="285 149 216 116 860"></span></button>
+<div class="choices" id="musicSize"><button aria-pressed="false">首页卡片</button><button aria-pressed="true">完整音乐</button></div></div></div>
+<div class="soundWork"><div id="musicStage" class="screen">
+<img src="assets/music.jpg" alt="音乐原稿中的播放区和发现音乐">
+<div id="songLayer"></div></div>
+<div class="caption"><div class="trackBar"><button aria-label="上一首" id="backSong">‹</button><small id="songInfo" aria-live="polite">兄弟抱一下 · 庞龙</small><button id="nextSong" aria-label="下一首">›</button></div><button id="songReset">恢复原稿 ↺</button></div>
+<p class="micro">无声交互演示 · 选中的曲目会带入座舱设计台的音乐页。</p></div>
+</div>
+</section>
+<section id="more" class="wrap chapter"><div class="folio">中控细节 <button data-img="7">页面总览 ↗</button></div>
+<div class="collection" id="collection"></div>
+<div class="critique" id="icons">
+<div><button class="text" data-img="apps">图标复盘 ↗</button><h2>遮住名字，<br>还能认出来吗？</h2>
+<p>这组图标是我最想重做的部分。每一枚都用了相同的底板和弧光。缩小后，最先被看到的依旧是那圈光，区分功能的白色符号却很难辨认。</p>
+<p>下一版我会先拿掉装饰，单独比较符号的轮廓，再决定每一枚需要多少光。</p></div>
+<div class="iconStudy"><div id="iconRow"></div>
+<div class="choices" id="iconScale"><button aria-pressed="true">大图对照</button><button aria-pressed="false">缩小一半</button><button aria-pressed="false">显示名称</button></div>
+</div></div>
+</section>
+<section class="sheet" id="lab">
+<div class="wrap">
+<div class="folio">座舱设计台 · 中控 <button data-img="6">触达分区原稿 ↗</button></div>
+<div class="twocol"><h2>谁离驾驶位<br>更近？</h2><div><p>地图在左边时，驾驶位伸手就能碰到它。如果把这一列让给音乐，导航要挪到哪里？</p><p class="subtle">拖动或点选两列换位。音乐和电话还能上下互换，侧栏和底部车控保持原位。</p></div></div>
+<div class="labbar"><div class="choices" id="presets"><button aria-pressed="true">原始布局</button><button aria-pressed="false">音乐靠左</button><button aria-pressed="false">车况靠左</button></div><button id="reach" aria-pressed="false">触达分区</button></div>
+<div id="layout"><canvas width="1920" height="1080" id="art" aria-label="中控首页布局预览"></canvas>
+<div id="zones" hidden><span>最佳交互区</span><span>可触控区</span><span>最差交互区</span></div>
+<div id="slots"></div></div>
+<div id="under">
+<div><p id="notice" aria-live="polite"></p><small>展页练习 · 分区示意依据提案第 6 页</small></div>
+<div class="ops"><button id="undo" disabled>撤销</button><button id="compare" aria-pressed="false">对照原稿</button><button id="save" disabled>保存 PNG ↓</button><a href="#finish" class="install">放回座舱 ↓</a></div>
+</div>
+</div></section>
+<section id="finish" class="wrap chapter">
+<div class="folio">座舱设计台 · 三屏联动 <button data-img="10">三屏样机 ↗</button></div>
+<div class="cockpitHead">
+<h2>坐回驾驶位。</h2>
+<div class="choices" id="variants" role="group" aria-label="座舱对照"><button aria-pressed="false">提案样机</button><button aria-pressed="true">我的座舱</button></div>
+</div>
+<button class="mock" id="inspect" aria-pressed="false" aria-label="放大座舱屏幕">
+<span class="mockScene"><canvas id="panorama" width="3440" height="924" aria-label="三屏座舱全景"></canvas></span>
+</button>
+<canvas id="mount" width="1920" height="1080" hidden></canvas>
+<div class="stations">
+<div><button class="enlarge" data-focus="0" aria-pressed="false">仪表</button><div class="choices" id="pilot"><button data-pilot="drive" aria-pressed="true">行驶</button><button data-pilot="park" aria-pressed="false">驻车</button><button data-pilot="charge" aria-pressed="false">充电</button></div></div>
+<div><button class="enlarge" data-focus="1" aria-pressed="false">中控</button><div class="choices" id="consoleMode"><button data-unit="home" aria-pressed="true">我的首页</button><button data-unit="map" aria-pressed="false">导航</button><button data-unit="music" aria-pressed="false">音乐</button></div></div>
+<div><button class="enlarge" data-focus="2" aria-pressed="false">副驾</button><div class="choices" id="companion"><button data-side="music" aria-pressed="true">歌单</button><button data-side="map" aria-pressed="false">行程</button><button data-side="off" aria-pressed="false">息屏</button></div></div>
+</div>
+<div class="review"><div><small>三屏组合练习 · 副驾由原稿组件重组</small><p id="verdict" aria-live="polite"></p></div><div class="tools"><button id="closer">放大中控 ＋</button><a href="#presets" id="editAgain">重排首页 ↑</a><button id="saveCabin" disabled>保存座舱全景 ↓</button></div></div>
+<small id="saved" role="status"></small><div class="sign"><button id="album" aria-label="翻看光盘背面"><img loading="lazy" src="assets/disc.webp" alt=""><img loading="lazy" src="assets/front.webp" alt="弯道之前，光盘封套"></button>
+<div><em>Within Reach</em><h2>无界风息</h2><p>无界系列 · 个人独立概念设计</p>
+<div class="tools"><button data-index>回看提案 ↗</button><a href="#start">回到开头 ↑</a></div></div></div>
+</section>
+</main>
+<dialog id="viewer" aria-label="原稿预览">
+<div class="viewerTop"><button id="grid">全部原稿</button><strong></strong><button id="zoom">原尺寸</button><button id="close" aria-label="关闭原稿">×</button></div>
+<div id="slides"></div><div class="step"><button id="prev">← 上一张</button><span></span><button id="next">下一张 →</button></div></dialog><script src="app.js"></script><script src="studio.js"></script><script src="journey.js"></script><script src="materials.js"></script></body></html>
