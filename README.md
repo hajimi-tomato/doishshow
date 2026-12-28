@@ -1,33 +1,41 @@
 # doish 的房间
 
-狗鱼（doish）的个人作品网站。3D 工作室里的复古电脑可以打开桌面作品集。
+狗鱼（doish）的个人作品网站。进房间挑一张光盘，或直接打开复古桌面浏览作品。
 
-- [进入 3D 工作室](https://hajimi-tomato.github.io/doishshow/studio/)
-- [直接打开桌面作品集](https://hajimi-tomato.github.io/doishshow/)
+**[进入三维房间](https://hajimi-tomato.github.io/doishshow/studio/)　[打开桌面作品集](https://hajimi-tomato.github.io/doishshow/)　[写访客簿](https://hajimi-tomato.github.io/doishshow/studio/#guestbook)　[读 UI 展示手册](https://hajimi-tomato.github.io/doishshow/studio/field-guide/)**
 
-## UI / UX 光盘
+## 项目目录
 
-在房间中打开光盘夹，选择作品并放进电脑。返回房间后可以从电脑桌面继续阅读，退盘后可换一张作品。
+| 顶层文件夹 | 主要用途 |
+| :-- | :-- |
+| [`assets/`](./assets/) | 桌面素材，包含壁纸、作品配图和公开版简历。 |
+| [`css/`](./css/) | 桌面样式，控制窗口、任务栏以及实习作品页的排版。 |
+| [`js/`](./js/) | 桌面交互，处理启动、开始菜单、窗口管理和作品导航。 |
+| [`studio/`](./studio/) | 三维房间与互动作品，包含光盘夹、草稿、灵感、收藏和访客簿。 |
 
-| 作品 | 互动体验 |
-| --- | --- |
+根目录的 [`index.html`](./index.html) 是桌面入口，房间里的电脑也会加载它。`.nojekyll` 让 GitHub Pages 直接发布静态文件。
+
+## 光盘作品
+
+打开房间里的光盘夹，选一张放进电脑。返回房间后可以从电脑继续阅读，退盘后再换一张。
+
+| 作品 | 可以体验什么 |
+| :-- | :-- |
 | [水乡行](https://hajimi-tomato.github.io/doishshow/studio/water-exhibit.html) | 重组旅行内容，制作一页手账 |
 | [运动周](https://hajimi-tomato.github.io/doishshow/studio/sports-week/) | 对照服务旅程，设计运动卡片 |
 | [校内知推](https://hajimi-tomato.github.io/doishshow/studio/recruit/) | 搭建企业招聘工作台 |
 | [无界风息 HMI](https://hajimi-tomato.github.io/doishshow/studio/hmi/) | 体验模拟行驶，组合三屏座舱 |
 
-## 仓库目录
+## 访客簿
 
-| 路径 | 用途 |
-| --- | --- |
-| [`studio/`](studio/) | 3D 工作室的生产构建。入口是 `studio/index.html`，窗口视频、季节背景和构建资源位于 `studio/assets/`。 |
-| [`index.html`](index.html) | 桌面作品集入口。工作室里的电脑也从这里加载桌面。 |
-| [`assets/`](assets/)、[`css/`](css/)、[`js/`](js/) | 桌面作品集使用的图片、文档、样式和脚本。 |
+从桌面开始菜单或房间桌上的本子进入。可用五种笔在方格纸上写画、添加新页，并将当前页下载为 PNG。
 
-## 发布
+**笔迹仅保存在当前设备的当前浏览器中。** 其他访客看不到你的笔迹。更换浏览器或清除网站数据前，请先导出想保留的页面。
 
-GitHub Pages 从 `main` 分支根目录发布。这个公开仓库保存供 Pages 使用的静态发布文件。
+## 发布与维护
 
-更新工作室时，在开发项目中运行 `npm run build`，将正式房间入口及所引用的资源同步到 `studio/`。一条提交内一起更新入口和对应资源，并检查媒体路径在 `/studio/` 下能正常加载。更新桌面作品集时，同时检查独立入口和房间电脑里的桌面。
+这个仓库保存网站的静态发布文件。GitHub Pages 从 `main` 分支根目录发布。
 
-在 [部署记录](https://github.com/hajimi-tomato/doishshow/deployments) 确认发布状态后，再打开工作室与桌面作品集核对页面。
+1. 在开发项目运行 `npm run build`，将正式房间入口和它引用的资源一起更新到 `studio/`，保留上一版入口所需的缓存依赖。
+2. 发布前检查桌面入口、房间内电脑和四张光盘。访客笔迹、本地数据库、密钥和临时预览不进入公开仓库。
+3. 查看[部署记录](https://github.com/hajimi-tomato/doishshow/deployments)，确认线上访客簿可以写画、刷新恢复和导出。
