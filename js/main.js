@@ -331,6 +331,9 @@ document.addEventListener('DOMContentLoaded', () => {
         if(!event.target.closest('#start-menu')&&!event.target.closest('#start-btn'))closeMenus();
     });
 
+    document.querySelector('[data-room-guestbook]')?.addEventListener('click',()=>{
+        location.assign('./studio/#guestbook');
+    });
     document.querySelector('#start-btn').addEventListener('click',event=>{
         event.stopPropagation(); const menu=document.querySelector('#start-menu'); menu.classList.toggle('open');
         event.currentTarget.classList.toggle('active'); event.currentTarget.setAttribute('aria-expanded',menu.classList.contains('open')?'true':'false');
