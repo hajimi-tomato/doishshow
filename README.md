@@ -25,6 +25,9 @@
 | [运动周](https://hajimi-tomato.github.io/doishshow/studio/sports-week/) | 对照服务旅程，设计运动卡片 |
 | [校内知推](https://hajimi-tomato.github.io/doishshow/studio/recruit/) | 搭建企业招聘工作台 |
 | [无界风息 HMI](https://hajimi-tomato.github.io/doishshow/studio/hmi/) | 体验模拟行驶，组合三屏座舱 |
+| [涂抹 · Liquid Studio](https://hajimi-tomato.github.io/doishshow/studio/liquid/) | 在照片上涂抹、调整玻璃折射、对照原图并下载作品 |
+
+[打开制作菜单](https://hajimi-tomato.github.io/doishshow/studio/roadmap/) · [从光盘夹选中涂抹](https://hajimi-tomato.github.io/doishshow/studio/#discs/liquid)
 
 ## 访客簿
 
@@ -37,5 +40,5 @@
 这个仓库保存网站的静态发布文件。GitHub Pages 从 `main` 分支根目录发布。
 
 1. 在开发项目运行 `npm run build`，将正式房间入口和它引用的资源一起更新到 `studio/`，保留上一版入口所需的缓存依赖。
-2. 发布前检查桌面入口、房间内电脑和四张光盘。访客笔迹、本地数据库、密钥和临时预览不进入公开仓库。
+2. 发布前检查桌面入口、房间内电脑和五张光盘。访客笔迹、本地数据库、密钥和临时预览不进入公开仓库。
 3. 查看[部署记录](https://github.com/hajimi-tomato/doishshow/deployments)，确认线上访客簿可以写画、刷新恢复和导出。

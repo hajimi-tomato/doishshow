@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>涂抹 · Liquid Studio | doish.</title>
+<link rel="stylesheet" href="./room.css"></head>
+<body>
+<header>
+<a class="home" href="../#discs/liquid" id="home"><span class="disc"></span><span id="back">← 光盘夹</span></a>
+<button id="tip"><span id="dots"><i class="on"></i><i></i><i></i></span><span id="cue" aria-live="polite">在照片上拖一笔</span></button>
+<nav><button id="help">用法</button><button id="out" hidden>退盘 ⏏</button></nav>
+</header>
+<iframe id="studio" title="涂抹图像工作台" allow="fullscreen; clipboard-write"></iframe>
+<dialog id="manual" aria-labelledby="how"><form method="dialog">
+<h2 id="how">给照片添一层流动的玻璃</h2>
+<p><b>01　涂抹</b>在示例照片上拖过花瓣，或导入自己的图片。用「推开」改变纹路，用「擦除」收回多余的部分。</p>
+<p><b>02　对比</b>按住画布上方的「原图」查看变化，松开回到作品。在「玻璃」里调整折射和反光。</p>
+<p><b>03　带走</b>「保存作品」留在当前浏览器。要保存到设备，在导出区选 PNG，点「下载图片」。</p>
+<footer><a href="https://github.com/hajimi-tomato/liquid-studio-mint" target="_blank" rel="noopener">项目源码 ↗</a><button>回到画布</button></footer>
+</form></dialog>
+<dialog id="confirm" aria-labelledby="leave"><form method="dialog"><h2 id="leave">退出涂抹并退盘？</h2><p>退盘会关闭画布。想留住当前版本，请先保存作品或下载图片。返回房间可以保留当前画布。</p><footer><button>继续编辑</button><button value="eject">确认退盘</button></footer></form></dialog>
+<script src="./room.js"></script></body></html>

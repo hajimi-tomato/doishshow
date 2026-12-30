@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>房间与光盘集 · 制作菜单</title>
+<link rel="stylesheet" href="./menu.css"></head>
+<body>
+<header><div class="top"><strong>doish.</strong><span>房间与光盘集</span><a id="open-room" href="../" target="_blank" rel="noopener">进入房间 ↗</a><button id="download">导出进度 ↓</button></div></header>
+<main><aside><h1>制作菜单</h1><p id="summary">已接入 5 / 15 张 · 含 4 张 UI 作品</p><nav id="menu" aria-label="产品路线"></nav></aside>
+<article>
+<div class="progress"><b id="where"></b><div class="line"><div id="fill"></div></div><span id="total"></span></div>
+<section class="feature"><div><span id="code"></span><h2 id="title"></h2><p id="goal"></p><div id="links"></div></div><div class="art" aria-hidden="true"><img alt="" id="disc"><img alt="" id="cover"></div></section>
+<div class="section"><h3 id="subtitle">执行清单</h3><strong id="count"></strong></div>
+<div id="tasks"></div>
+<div class="accept"><b id="label">验收标准</b><p id="accept"></p></div>
+<details id="memo"><summary id="memoTitle">个人备注</summary><textarea rows="3" id="notes" aria-label="个人备注" placeholder="记下试用反馈、取舍或下次要改的地方"></textarea></details>
+<div class="bottom"><button id="prev">← 上一步</button><small id="saved" role="status">勾选和备注仅保存在当前浏览器</small><button id="next"></button></div>
+</article></main><script src="config.js"></script><script src="steps.js"></script><script src="menu.js"></script></body></html>
